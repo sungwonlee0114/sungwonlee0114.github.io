@@ -19,7 +19,7 @@ window.SITE = {
   capabilities: [
     { no: "01", title: "Motion & Typography", kr: "모션 · 키네틱 타이포", text: "After Effects 중심의 타이틀, 인트로, 가사 모션, 트레일러 편집" },
     { no: "02", title: "3D & VFX", kr: "3D · 합성", text: "Maya 모델링·레이아웃, 실사 위 3D 오브젝트 합성" },
-    { no: "03", title: "Film & Aerial", kr: "촬영 · 드론", text: "FPV·매빅 드론과 카메라 촬영, 컷 편집과 색보정 · 드론 자격증 4종 보유" }
+    { no: "03", title: "Film & Aerial", kr: "촬영 · 드론", text: "FPV·매빅 드론과 카메라 촬영, 컷 편집과 색보정 · 초경량비행장치 조종자증명 4종 보유" }
   ],
 
   /* ---------------- 작업 (목록 순서 = 노출 순서) ---------------- */
@@ -248,12 +248,12 @@ window.SITE = {
         ["CONTEXT", "개인 작업"],
         ["ROLE", "드론 촬영 · 편집 · 색보정 (단독)"],
         ["GEAR", "DJI FPV, DJI Mavic Air 2"],
-        ["LICENSE", "드론 자격증 4종 보유"],
+        ["LICENSE", "초경량비행장치 조종자증명 4종"],
         ["YEAR", "2023 – 2025"]
       ],
       body: [
         "FPV 드론으로는 해안의 빌딩 사이와 바다 위 조형물을 스치듯 빠르게 지나가고, 매빅 에어 2로는 제주의 해안선과 리조트를 천천히 내려다봤습니다. 같은 하늘이라도 기체에 따라 리듬이 완전히 달라집니다.",
-        "드론 자격증을 갖추고 있어서 비행 계획부터 촬영, 편집까지 혼자 진행합니다."
+        "초경량비행장치 조종자증명(4종)을 갖추고 있어서 비행 계획부터 촬영, 편집까지 혼자 진행합니다."
       ],
       stills: ["fpv_01", "fpv_02", "fpv_03", "fpv_04", "fpv_05", "fpv_06", "jeju_01", "jeju_02", "jeju_03", "jeju_04", "jeju_05", "jeju_06", "jeju_07", "jeju_08"]
     }
@@ -295,7 +295,7 @@ window.SITE = {
       ["2026", "디지털 시민성 챌린지 시상식 인트로 타이틀 (외주)"],
       ["2023", "ESG 문화예술 장학생 영상 부문 수상"]
     ],
-    license: ["드론 자격증 4종"],
+    license: ["초경량비행장치 조종자증명 4종"],
     tools: ["After Effects", "Premiere Pro", "Photoshop", "Illustrator", "Maya", "Media Encoder", "DJI FPV · Mavic", "Claude (AI)"]
   }
 };
