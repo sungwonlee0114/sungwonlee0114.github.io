@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>이성원 SUNGWON LEE — Motion Graphic Designer</title>
+<meta name="description" content="모션 그래픽 디자이너 이성원의 포트폴리오. 키네틱 타이포그래피, 3D·VFX, 드론 촬영까지 기획부터 편집까지 직접 만듭니다.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="이성원 SUNGWON LEE — Motion Graphic Designer">
+<meta property="og:description" content="키네틱 타이포그래피 · 3D · VFX · 드론 촬영. 기획부터 편집까지 혼자 끝까지 만드는 모션 그래픽 디자이너.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 웹폰트는 비차단 로드: CDN이 느려도 페이지·스크립트가 멈추지 않음 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&display=swap"></noscript>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="is-loading">
+
+<!-- loader -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__name" data-split>SUNGWON LEE</div>
+  <div class="loader__tc mono">TC <span>00:00:00:00</span></div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<!-- nav -->
+<header class="nav">
+  <a class="nav__logo" href="#top" aria-label="홈으로">SW.LEE</a>
+  <nav class="nav__links" aria-label="주요 메뉴">
+    <a href="#work">Work</a><a href="#archive">Archive</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav__tc mono" aria-hidden="true"><i></i>TC <span id="tc">00:00:00:00</span></div>
+</header>
+
+<main id="top">
+  <!-- hero -->
+  <section class="hero" aria-label="소개">
+    <video class="hero__video" id="heroVideo" muted loop playsinline autoplay preload="auto" poster="assets/img/reel_poster.jpg"></video>
+    <div class="hero__shade"></div>
+    <p class="hero__line" id="heroLine"></p>
+    <button class="hero__play" id="playReel" type="button"><span class="hero__playbtn" aria-hidden="true">▶</span><span class="mono">PLAY REEL · <b id="reelLen">00:40</b></span></button>
+    <h1 class="hero__name" data-split aria-label="이성원 SUNGWON LEE">SUNGWON LEE</h1>
+    <div class="hero__meta mono"><span>MOTION GRAPHIC DESIGNER — KOREA</span><span class="hide-sm">AE · MAYA · PS · PR · DRONE</span><span>↓ SCROLL</span></div>
+  </section>
+
+  <!-- statement -->
+  <section class="statement wrap" aria-label="작업 소개">
+    <p class="statement__kr rv" id="statementKr"></p>
+    <p class="statement__en mono rv" id="statementEn"></p>
+    <div class="caps" id="caps"></div>
+  </section>
+
+  <!-- works -->
+  <section class="works wrap" id="work" aria-label="작업 목록">
+    <div class="sec-head">
+      <h2 class="display rv">SELECTED<br>WORKS<sup class="mono" id="workCount"></sup></h2>
+      <div class="chips" id="chips" role="tablist" aria-label="분야 필터">
+        <button class="on" data-f="all" role="tab" aria-selected="true">ALL</button>
+        <button data-f="motion" role="tab" aria-selected="false">MOTION</button>
+        <button data-f="title" role="tab" aria-selected="false">TITLE · TRAILER</button>
+        <button data-f="3d" role="tab" aria-selected="false">3D · VFX</button>
+        <button data-f="film" role="tab" aria-selected="false">FILM</button>
+      </div>
+    </div>
+    <ol class="rows" id="rows"></ol>
+  </section>
+
+  <!-- archive -->
+  <section class="archive wrap" id="archive" aria-label="아카이브">
+    <div class="sec-head">
+      <h2 class="display rv">ARCHIVE &amp;<br>PLAYGROUND</h2>
+      <p class="sec-note">모션 스터디, 키네틱 타이포, Maya 3D, 촬영 — 작업의 폭을 보여주는 짧은 작업들.</p>
+    </div>
+    <div class="masonry" id="masonry"></div>
+  </section>
+
+  <!-- about -->
+  <section class="about wrap" id="about" aria-label="소개">
+    <div class="about__col">
+      <h3 class="label">ABOUT</h3>
+      <p class="about__bio" id="bio"></p>
+    </div>
+    <div class="about__col">
+      <h3 class="label">HISTORY</h3>
+      <ul class="list" id="history"></ul>
+      <h3 class="label mt">LICENSE</h3>
+      <ul class="list" id="license"></ul>
+    </div>
+    <div class="about__col">
+      <h3 class="label">TOOLS</h3>
+      <div class="tools" id="tools"></div>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <footer class="contact wrap" id="contact">
+    <a class="contact__big" id="mailBig" href="#">LET’S MAKE<br>IT <em>MOVE.</em></a>
+    <div class="contact__grid">
+      <a class="contact__item" id="mail" href="#"><span class="label">EMAIL</span><b></b></a>
+      <a class="contact__item" id="insta" href="#" target="_blank" rel="noopener"><span class="label">INSTAGRAM</span><b></b></a>
+      <a class="contact__item" id="yt" href="#" target="_blank" rel="noopener"><span class="label">YOUTUBE</span><b></b></a>
+      <a class="contact__item" href="card/"><span class="label">CARD</span><b>명함형 포트폴리오 →</b></a>
+    </div>
+    <div class="contact__foot mono"><span>© 2026 SUNGWON LEE</span><span>ALL WORKS BY SUNGWON LEE UNLESS NOTED</span><a href="#top">↑ TOP</a></div>
+  </footer>
+</main>
+
+<!-- project detail -->
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="dTitle" hidden>
+  <div class="detail__bar">
+    <span class="mono" id="dCrumb"></span>
+    <button class="detail__close" id="dClose" type="button" aria-label="닫기">CLOSE ✕</button>
+  </div>
+  <article class="detail__inner wrap" id="dBody"></article>
+</div>
+
+<!-- media modal (reel / archive video / image) -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="미디어 보기" hidden>
+  <button class="modal__close" id="mClose" type="button" aria-label="닫기">✕</button>
+  <div class="modal__stage" id="mStage"></div>
+  <div class="modal__cap mono" id="mCap"></div>
+</div>
+
+<!-- hover preview -->
+<div class="peek" id="peek" aria-hidden="true"><video muted loop playsinline preload="none"></video><span class="mono">▶ LOOP</span></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
