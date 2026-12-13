@@ -27,8 +27,8 @@ window.SITE = {
     {
       id: "kyo",
       title: "KYO",
-      titleSub: "졸업작품",
-      kicker: "Graduation Film — Lyric Motion Graphics",
+      titleSub: "모션그래픽 단편",
+      kicker: "Short Film — Lyric Motion Graphics",
       tags: ["motion", "3d"],
       field: "Motion Graphics · Kinetic Type · 3D",
       roleShort: "기획 · 디자인 · 3D · 편집",
@@ -36,13 +36,13 @@ window.SITE = {
       loop: "assets/loop/kyo.mp4",
       poster: "assets/img/stills/kyo_02.jpg",
       video: "assets/video/kyo.mp4",
-      summary: "실리카겔(Silica Gel)의 곡 〈Kyo181〉 가사를 글자와 오브젝트로 옮긴 2분 12초짜리 모션그래픽. 졸업전시에서 A1 포스터와 함께 상영했습니다.",
+      summary: "실리카겔(Silica Gel)의 곡 〈Kyo181〉 가사를 글자와 오브젝트로 옮긴 2분 12초짜리 모션그래픽. 〈영상미디어 전시회〉에서 A1 포스터와 함께 상영했습니다.",
       credits: [
         ["ROLE", "기획 · 디자인 · 애니메이션 · 3D · 편집 (단독)"],
         ["TOOLS", "After Effects, Photoshop, Maya"],
         ["FORMAT", "02:12 · 3840×2160 · 29.97fps"],
         ["YEAR", "2026"],
-        ["SHOWN AT", "영상학부 졸업전시 〈영상미디어 전시회〉<br>2026.11.17 – 11.20"]
+        ["SHOWN AT", "〈영상미디어 전시회〉<br>2026.11.17 – 11.20"]
       ],
       body: [
         "‘어디에 숨었니’, ‘무슨 생각이니’, ‘꿈을 꾸어봤니’ — 곡 속의 질문형 가사를 한 줄씩 화면에 던지는 구조로 짰습니다. 흑백 그레인을 기본 톤으로 깔고, 감정이 커지는 순간에만 블루와 레드를 써서 화면의 온도를 바꿨습니다.",
@@ -55,7 +55,7 @@ window.SITE = {
           ["스타일 프레임", "흑백 그레인 + 블루/레드 포인트 컬러 규칙, 장체 타이포 ‘KYO’를 반복 모티프로 설정"],
           ["3D 레이아웃 (Maya)", "행성·반지·손 오브젝트 배치와 카메라 무빙을 뷰포트에서 확인"],
           ["컴포지팅 (After Effects)", "키네틱 타이포, 그레인, 라이트·글로우 처리와 음악 싱크"],
-          ["전시", "A1 포스터 디자인, 졸업전시 상영"]
+          ["전시", "A1 포스터 디자인, 전시 상영"]
         ],
         compare: [
           ["assets/img/process/kyo_3_final.jpg", "assets/img/process/kyo_3_view.jpg"],
@@ -107,9 +107,9 @@ window.SITE = {
       loop: "assets/loop/exhibition.mp4",
       poster: "assets/img/stills/exhibition_07.jpg",
       video: "assets/video/exhibition.mp4",
-      summary: "2026 영상학부 졸업전시 〈영상미디어 전시회〉 현장에서 쓰인 인트로 모션 4종. 졸업준비위원회의 요청으로 만들었습니다.",
+      summary: "2026 〈영상미디어 전시회〉 현장에서 쓰인 인트로 모션 4종. 전시 준비위원회의 요청으로 만들었습니다.",
       credits: [
-        ["CONTEXT", "졸업준비위원회 요청 · 전시 현장 상영"],
+        ["CONTEXT", "전시 준비위원회 요청 · 현장 상영"],
         ["ROLE", "디자인 · 애니메이션 (단독)"],
         ["TOOLS", "After Effects"],
         ["FORMAT", "00:35 · 3840×2160 · 4 versions"],
@@ -287,11 +287,10 @@ window.SITE = {
 
   /* ---------------- 소개 ---------------- */
   about: {
-    bio: "이성원 — 영상미디어를 전공한 모션 그래픽 디자이너입니다. 글자가 움직이는 방식과, 2D와 3D가 만나는 지점에 관심이 많습니다. After Effects를 중심으로 Maya, 카메라와 드론 촬영까지 다루기 때문에, 작업 하나를 기획부터 완성까지 혼자 끝낼 수 있습니다. 지금은 졸업을 앞두고 함께 일할 팀을 찾고 있습니다.",
+    bio: "이성원 — 영상미디어를 전공한 모션 그래픽 디자이너입니다. 글자가 움직이는 방식과, 2D와 3D가 만나는 지점에 관심이 많습니다. After Effects를 중심으로 Maya, 카메라와 드론 촬영까지 다루기 때문에, 작업 하나를 기획부터 완성까지 혼자 끝낼 수 있습니다. 지금은 함께 일할 팀을 찾고 있습니다.",
     history: [
-      ["2027.02", "백석예술대학교 영상학부 영상미디어 졸업예정"],
-      ["2026.11", "졸업전시 〈영상미디어 전시회〉 — 〈KYO〉 상영"],
-      ["2026.11", "졸업전시 인트로 모션 4종 제작"],
+      ["2026.11", "〈영상미디어 전시회〉 — 〈KYO〉 상영"],
+      ["2026.11", "〈영상미디어 전시회〉 인트로 모션 4종 제작"],
       ["2026", "디지털 시민성 챌린지 시상식 인트로 타이틀 (외주)"],
       ["2023", "ESG 문화예술 장학생 영상 부문 수상"]
     ],
